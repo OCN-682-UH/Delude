@@ -1,3 +1,8 @@
+###### Final Project
+[Website link](https://01a252a3-6afd-4a31-509b-96d5ec1fad28.share.connect.posit.cloud/)
+
+[github repo link](https://github.com/OCN-682-UH/Delude_Final_Project)
+
 ###### Week 2 scripting assignment is done!
 ###### Week 3 plotting assignment is done!
 ###### Week 4 tydr/dyplr assignments done!
